@@ -2,7 +2,7 @@ package exercise_8.Q_3_OrderProcessor;
 
 public class Test {
     public static void main(String[] args){
-        Payment pp = new CreditCardProcessor();
+        Payment pp = new CreditCard();
         Payment ap = new Applepay();
         Payment bn = new bitcoin("cninianimiacai");
         Payment payp = new paypal();
