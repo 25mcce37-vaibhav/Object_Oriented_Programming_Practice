@@ -33,7 +33,5 @@ public class Test {
         for(String i: Registry.keySet()){
             System.out.println("the safe values out of all the provided data packets with there sourceID " + i + " is " + Registry.get(i));
         }
-
-
     }
 }
