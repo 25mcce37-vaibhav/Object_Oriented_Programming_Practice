@@ -24,6 +24,10 @@ public class test {
         list1.add(acc4);
         list1.add(acc5);
         list1.add(acc6);
+        for(Account item : list1){
+            System.out.println("Account number=  " + (int)item.get_Accountno() + " balance= " + item.get_balance());
+        }
+        System.out.println("--------------------------------------------------------------------------------");
         for(int i =1;i<list1.size();i++){
             for(int j =0;j<i;j++){
                 if(Ac.compare(list1.get(i),list1.get(j)) == -1  ){
